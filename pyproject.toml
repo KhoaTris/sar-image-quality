@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sar-image-quality"
+version = "0.1.0"
+description = "Measure resolution, sidelobes, position error and calibration of an ICEYE image on surveyed corner reflectors"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Nguyen Tri Anh Khoa" }]
+dependencies = ["numpy", "rasterio>=1.4", "pyproj", "scipy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+figures = ["matplotlib", "opencv-python-headless"]
+
+[project.scripts]
+sarquality = "sarquality.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

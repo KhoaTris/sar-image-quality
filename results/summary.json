@@ -1,0 +1,23 @@
+{
+ "image": "ICEYE_9QHN18_20260425T222259Z_9575687_X75_SM_SLC.tif",
+ "reflectors_facing_the_radar": 13,
+ "used": 13,
+ "incidence_deg": 18.8,
+ "range_error_mean_m": 37.083,
+ "range_error_spread_m": 0.029,
+ "azimuth_error_mean_m": 2.19,
+ "azimuth_error_spread_m": 0.124,
+ "dry_air_delay_m": 2.25,
+ "range_width_m": 0.634,
+ "range_width_theory_m": 0.626,
+ "azimuth_width_m": 2.747,
+ "azimuth_width_theory_m": 2.658,
+ "range_pslr_db": -12.7,
+ "azimuth_pslr_db": -14.4,
+ "range_islr_db": -10.1,
+ "azimuth_islr_db": -11.7,
+ "calibration_constant_measured": 9.730718204394071e-07,
+ "calibration_factor_in_file": 3.102749865722923,
+ "reference_reflectors_differ_db": 2.75,
+ "typical_ground_sigma0_db": -6.6
+}
